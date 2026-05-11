@@ -1,0 +1,12 @@
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+torchaudio==2.5.1+cu121
+--index-url https://download.pytorch.org/whl/cu121
+
+ultralytics==8.4.40
+kornia==0.8.2
+opencv-python==4.13.0.92
+matplotlib==3.10.8
+numpy
+PyYAML
+requests

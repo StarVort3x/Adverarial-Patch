@@ -1,0 +1,43 @@
+seed: 42
+
+model:
+  weights: "yolov8n.pt"
+
+data:
+  img_size: 640
+  max_images: 30
+
+patch:
+  base_size: 100
+  area_ratio: 0.20
+  torso_bias: 0.58
+  jitter_ratio: 0.00
+
+attack:
+  target_class_id: 0
+  topk_anchors: 400
+  margin_weight: 25.0
+  fallback_person_conf: 0.10
+
+
+eot:
+  rotation_deg: 5
+  scale_range: [0.95, 1.05]
+  brightness: 0.0
+  contrast: 0.0
+  saturation: 0.0
+  hue: 0.0
+  blur_kernel: 3
+  blur_sigma: 0.3
+
+train:
+  iterations: 400
+  lr: 0.08
+  tv_lambda: 0.01
+  log_every: 20
+  batch_size: 30
+  eot_samples: 1
+
+eval:
+  detect_threshold: 0.5
+  eval_batch_size: 8
